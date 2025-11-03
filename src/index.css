@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dark mode config */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Dark mode background & text colors */
+  .dark body {
+    background-color: #1a202c;
+    /* Tailwind gray-900 */
+    color: #fff;
+  }
+}
+
+/* Card component */
+.card {
+  @apply p-4 bg-white dark:bg-gray-800 rounded-md shadow;
+}
+
+/* Buttons */
+button {
+  @apply transition-colors duration-200;
+}
+
+/* Form inputs */
+input,
+textarea,
+select {
+  @apply border rounded-md p-2 w-full dark:bg-gray-700 dark:text-white dark:border-gray-600;
+}
+
+/* Hover and focus states */
+input:focus,
+textarea:focus,
+select:focus {
+  @apply outline-none ring-2 ring-green-500;
+}
+
+/* Links */
+a {
+  @apply text-white hover:underline;
+}
